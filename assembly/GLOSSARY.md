@@ -64,7 +64,9 @@ Where a specification formally defines a term, the definition here paraphrases i
 | **Device-class schema** | An existing standard schema for a type of equipment, such as DMTF Redfish for GPUs and accelerators. SILO references these rather than redefining them. | [2] |
 | **Sustainability metadata** | Information existing hardware schemas generally lack, such as expected device lifespan, embodied-carbon linkage or environmental operating context. Whether SILO should define an extension for it is an open issue. | [2] |
 | **Metric** (WDPC usage) | In WDPC, a one-way message reporting the current status or historical performance of a component. | [4] |
-| **Metric** (SILO usage) | A standardised operational measurement exposed through SILO, such as PUE, energy consumption or carbon emissions. New metric types go through the SILO governance process. | [1][2] |
+| **Metric** (SILO usage) | A standardised operational measurement exposed through SILO, such as PUE, energy consumption or carbon emissions. New metric types go through the SILO governance process. In the Assembly, Topic 3 avoids this word and uses Measurement and KPI instead. | [1][2] |
+| **Measurement** | A quantity a data source reports, such as power draw or inlet temperature. A measurement may be carried as a WDPC Metric. Used in the Assembly in place of Metric (SILO usage). | Topic 3 definition |
+| **KPI** | An efficiency figure calculated from measurements, such as PUE, WUE or CUE. A KPI is not itself a measurement. | Topic 3 definition |
 | **Signal** | In WDPC, a two-way message conveying intent, forecasts or policy requirements that influence future behaviour, rather than reporting current state. | [4] |
 | **Intent-based signal** | A WDPC signal that conveys operational intent or forecasting information rather than current measurements alone. | [4] |
 | **Ticker symbol** | In WDPC, a standard identifier for a specific data stream on the bus, similar to an identifier in financial market data. | [4] |

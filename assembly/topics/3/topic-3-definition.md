@@ -31,7 +31,7 @@ Starting position: PUE, WUE and CUE. Participants can challenge this.
 
 **D4 What minimum sampling resolution applies?** (Values, per measurement or group of measurements)
 
-For reference, the WDPC Technical Specification already sets temporal resolutions for data on the WDPC Data Bus, from 100 ms for node power profiling to 15 minutes for external coordination (WDPC Table 1).
+For reference, the WDPC Technical Specification already sets temporal resolutions for data on the WDPC Data Bus, from 100 ms for node power profiling to 15 minutes for external coordination (WDPC Table 1). These serve real-time coordination on the bus; SILO's minimum may be coarser.
 
 **D5 What does SILO require about accuracy?** (Choice)
 
@@ -44,13 +44,17 @@ For reference, the WDPC Technical Specification already sets temporal resolution
 - **Measurement:** a quantity a data source reports, such as power draw or inlet temperature. A measurement may be carried as a WDPC Metric. This Topic uses "measurement" so it is not confused with the WDPC term Metric.
 - **Engineering unit:** the physical unit a measurement is expressed in, such as kilowatts or degrees Celsius.
 - **Canonical unit:** the single unit the SILO Semantic Layer sets for a measurement.
-- **Sampling resolution:** how often a measurement is taken.
+- **Sampling resolution:** how often a new value for a measurement is made available. A source may take readings more often than it makes them available.
 - **Stated accuracy:** the accuracy a source declares for a measurement.
 - **PUE, WUE and CUE:** Power Usage Effectiveness, Water Usage Effectiveness and Carbon Usage Effectiveness, efficiency figures reported for a data center.
 
 #### Required shape and level of detail
 
 Candidates follow the Topic 3 candidate template. They name measurements and units and give values for resolution and accuracy. They may name a device-class schema or protocol only as an example. They do not describe the full semantic model, data fields, protobuf schemas or KPI calculation methods.
+
+Each measurement belongs to one domain only, and sits in the same domain in every candidate. The Discover synthesis assigns each measurement named in the responses to a domain.
+
+Where a KPI needs a measurement from inside SILO's internal layer that responses say a typical enterprise or colocation site cannot provide with the instruments it already has, candidates either drop the KPI from D3, or keep it and include the measurement in D2. Where responses disagree, each side is taken by at least one candidate.
 
 #### Discover questions
 
@@ -63,8 +67,8 @@ Candidates follow the Topic 3 candidate template. They name measurements and uni
 **3 Which efficiency figures must that minimum support?**
 *SILO starts from PUE, WUE and CUE. Say which you report or rely on and which measurements each needs, including any that come from outside the data center, such as grid carbon intensity. Name any figure you would add or drop.*
 
-**4 How often, and how accurately, must those measurements be taken?**
-*Drawing on systems you run or report from, say what sampling interval makes a figure usable, whether sources should state their accuracy or meet a minimum accuracy, and where a stricter requirement would cost more than it is worth.*
+**4 How often must a new value for each measurement be available?**
+*Drawing on systems you run or report from, say what interval makes a figure usable and where a shorter one would cost more than it is worth. Also say whether sources should state their accuracy, or meet a minimum accuracy.*
 
 #### Ground rules
 

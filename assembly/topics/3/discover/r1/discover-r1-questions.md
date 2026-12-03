@@ -7,5 +7,5 @@
 **3 Which efficiency figures must that minimum support?**
 *SILO starts from PUE, WUE and CUE. Say which you report or rely on and which measurements each needs, including any that come from outside the data center, such as grid carbon intensity. Name any figure you would add or drop.*
 
-**4 How often, and how accurately, must those measurements be taken?**
-*Drawing on systems you run or report from, say what sampling interval makes a figure usable, whether sources should state their accuracy or meet a minimum accuracy, and where a stricter requirement would cost more than it is worth.*
+**4 How often must a new value for each measurement be available?**
+*Drawing on systems you run or report from, say what interval makes a figure usable and where a shorter one would cost more than it is worth. Also say whether sources should state their accuracy, or meet a minimum accuracy.*

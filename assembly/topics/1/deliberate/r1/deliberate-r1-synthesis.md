@@ -99,15 +99,3 @@ SILO stops at the data it serves: consuming applications cannot claim; equipment
 ## Where Views Still Differ
 
 The main residual risk is a participant focused on rich semantics who wants staleness detection, semantic portability mechanisms and spatial context stated explicitly. The first two are deferred to later Topics or barred by the scope rule against naming mechanisms. A smaller risk is a supplier-side supporter uneasy about any application claim, which is mitigated by making the claim optional and ruling out rules on algorithms. Both look resolvable.
-
----
-
-## What Happens Next
-
-The next email opens Decide, where you will be asked to endorse, consent to, or object to the leading candidate.
-
-Thanks again for the care you're putting into this.
-
-The GSF team
-
-<small>Thread ID: mwt5oaijgroy1wi</small>

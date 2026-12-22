@@ -67,6 +67,9 @@ Where a specification formally defines a term, the definition here paraphrases i
 | **Metric** (SILO usage) | A standardised operational measurement exposed through SILO, such as PUE, energy consumption or carbon emissions. New metric types go through the SILO governance process. In the Assembly, Topic 3 avoids this word and uses Measurement and KPI instead. | [1][2] |
 | **Measurement** | A quantity a data source reports, such as power draw or inlet temperature. A measurement may be carried as a WDPC Metric. Used in the Assembly in place of Metric (SILO usage). | Topic 3 definition |
 | **KPI** | An efficiency figure calculated from measurements, such as PUE, WUE or CUE. A KPI is not itself a measurement. | Topic 3 definition |
+| **Validation** | Checking data against defined rules before it is used. Each rule is a check, which SILO may make mandatory or advisory. | Topic 4 definition |
+| **Provenance** | Where a value came from: the device or data source that produced it. | Topic 4 definition |
+| **Lineage** | The record of a value's provenance and of everything done to it before it was served. | Topic 4 definition |
 | **Signal** | In WDPC, a two-way message conveying intent, forecasts or policy requirements that influence future behaviour, rather than reporting current state. | [4] |
 | **Intent-based signal** | A WDPC signal that conveys operational intent or forecasting information rather than current measurements alone. | [4] |
 | **Ticker symbol** | In WDPC, a standard identifier for a specific data stream on the bus, similar to an identifier in financial market data. | [4] |
